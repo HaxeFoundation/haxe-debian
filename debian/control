@@ -5,7 +5,7 @@ Maintainer: Andy Li <andy@onthewings.net>
 Standards-Version: 4.7.2
 Build-Depends: debhelper (>= 10),
                dh-ocaml,
-               ocaml-nox,
+               ocaml,
                ocaml-findlib,
                ocaml-dune (>= 3),
                camlp5,
